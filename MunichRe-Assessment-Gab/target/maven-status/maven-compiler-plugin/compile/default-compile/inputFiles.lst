@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\controller\TaskController.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\ErrorResponse.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\ExecutionPlanResponse.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\PatchTaskRequest.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\ReplaceTaskRequest.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\TaskRequest.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\dto\TaskResponse.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\entity\Task.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\entity\TaskStatus.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\exception\GlobalExceptionHandler.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\exception\TaskNotFoundException.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\repository\TaskRepository.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\service\TaskMapper.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\service\TaskService.java
+C:\Users\User\Desktop\Java\MunichRe-Assessment-Gab\src\main\java\com\gab\taskmanagement\TaskManagementApplication.java

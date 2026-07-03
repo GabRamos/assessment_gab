@@ -1,0 +1,15 @@
+com\gab\taskmanagement\dto\TaskRequest.class
+com\gab\taskmanagement\dto\ExecutionPlanResponse.class
+com\gab\taskmanagement\entity\TaskStatus.class
+com\gab\taskmanagement\exception\TaskNotFoundException.class
+com\gab\taskmanagement\controller\TaskController.class
+com\gab\taskmanagement\dto\PatchTaskRequest.class
+com\gab\taskmanagement\repository\TaskRepository.class
+com\gab\taskmanagement\TaskManagementApplication.class
+com\gab\taskmanagement\dto\ErrorResponse.class
+com\gab\taskmanagement\dto\TaskResponse.class
+com\gab\taskmanagement\entity\Task.class
+com\gab\taskmanagement\service\TaskMapper.class
+com\gab\taskmanagement\service\TaskService.class
+com\gab\taskmanagement\dto\ReplaceTaskRequest.class
+com\gab\taskmanagement\exception\GlobalExceptionHandler.class
